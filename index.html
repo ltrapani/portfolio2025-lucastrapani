@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lucas Trapani | Portfolio</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <canvas id="particleCanvas"></canvas>
+
+    <nav id="navbar">
+        <div class="nav-container">
+            <a href="#hero" class="nav-logo">LT</a>
+            <ul class="nav-menu">
+                <li><a href="#about">Sobre mí</a></li>
+                <li><a href="#education">Educación</a></li>
+                <li><a href="#experience">Experiencia</a></li>
+                <li><a href="#projects">Proyectos</a></li>
+                <li><a href="#skills">Habilidades</a></li>
+                <li><a href="#contact">Contacto</a></li>
+            </ul>
+            <div class="nav-actions">
+                <button id="themeToggle" class="theme-toggle" aria-label="Alternar tema">
+                    <span class="theme-icon">🌗</span>
+                </button>
+                <a href="LucasTrapani_CV.pdf" download class="btn-cv">Descargar CV</a>
+            </div>
+        </div>
+    </nav>
+
+    <section id="hero" class="hero">
+        <div class="hero-content">
+            <h1 class="hero-title">
+                <span id="typewriter"></span>
+                <span class="cursor">|</span>
+            </h1>
+            <p class="hero-subtitle">Estudiante de Ingeniería en Sistemas | Desarrollador Web</p>
+            <div class="hero-buttons">
+                <a href="#about" class="btn-primary">Conoce más</a>
+                <a href="#contact" class="btn-secondary">Contacto</a>
+            </div>
+        </div>
+    </section>
+
+    <main class="container">
+        <section id="about" class="section fade-in">
+            <h2 class="section-title">Sobre mí</h2>
+            <div class="section-content">
+                <p class="about-text">
+                    Soy estudiante de Ingeniería en Sistemas con sólida formación técnica y experiencia en desarrollo de proyectos que combinan software y hardware.
+                </p>
+                <p class="about-text">
+                    Me apasiona crear soluciones tecnológicas y aprender continuamente. Busco una oportunidad laboral donde aplicar mis conocimientos y seguir creciendo profesionalmente.
+                </p>
+            </div>
+        </section>
+
+        <section id="education" class="section fade-in">
+            <h2 class="section-title">Educación</h2>
+            <div class="section-content">
+                <div class="timeline">
+                    <div class="timeline-item">
+                        <div class="timeline-marker"></div>
+                        <div class="timeline-content">
+                            <h3>Universidad Tecnológica Nacional (UTN)</h3>
+                            <p class="timeline-subtitle">Ingeniería en Sistemas de Información</p>
+                            <p class="timeline-period">2° año | 2024 – Actualidad</p>
+                        </div>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="timeline-marker"></div>
+                        <div class="timeline-content">
+                            <h3>Escuela Técnica Roberto Rocca</h3>
+                            <p class="timeline-subtitle">Técnico Electrónico</p>
+                            <p class="timeline-period">2015 – 2021</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="experience" class="section fade-in">
+            <h2 class="section-title">Experiencia</h2>
+            <div class="section-content">
+                <div class="experience-card">
+                    <div class="experience-header">
+                        <h3>Tenaris</h3>
+                        <span class="experience-year">2021</span>
+                    </div>
+                    <p class="experience-role">Pasantías en desarrollo de software y hardware</p>
+                    <ul class="experience-list">
+                        <li>Automatización de procesos y sistemas</li>
+                        <li>Programación de microcontroladores e interfaces</li>
+                        <li>Pruebas y validación de sistemas</li>
+                        <li>Documentación técnica</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <section id="projects" class="section fade-in">
+            <h2 class="section-title">Proyectos Destacados</h2>
+            <div class="projects-grid">
+                <div class="project-card">
+                    <div class="project-header">
+                        <h3>CORRE</h3>
+                        <span class="project-year">2019</span>
+                    </div>
+                    <p class="project-description">
+                        Juego de mesa electrónico desarrollado en lenguaje C con control mediante joystick y diseño 3D de componentes personalizados.
+                    </p>
+                    <div class="project-tags">
+                        <span class="tag">C</span>
+                        <span class="tag">Arduino</span>
+                        <span class="tag">Diseño 3D</span>
+                    </div>
+                </div>
+
+                <div class="project-card">
+                    <div class="project-header">
+                        <h3>MIDIENDO</h3>
+                        <span class="project-year">2020</span>
+                    </div>
+                    <p class="project-description">
+                        Sistema de medición en tiempo real utilizando ESP32, sensores integrados y aplicación web WiFi para visualización de datos.
+                    </p>
+                    <div class="project-tags">
+                        <span class="tag">ESP32</span>
+                        <span class="tag">IoT</span>
+                        <span class="tag">WiFi</span>
+                        <span class="tag">Sensores</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="skills" class="section fade-in">
+            <h2 class="section-title">Habilidades Técnicas</h2>
+            <div class="skills-grid">
+                <div class="skill-category">
+                    <h3>Lenguajes de Programación</h3>
+                    <div class="skill-tags">
+                        <span class="skill-tag">C</span>
+                        <span class="skill-tag">C++</span>
+                        <span class="skill-tag">JavaScript</span>
+                        <span class="skill-tag">HTML5</span>
+                        <span class="skill-tag">CSS3</span>
+                        <span class="skill-tag">React JS</span>
+                    </div>
+                </div>
+                <div class="skill-category">
+                    <h3>Hardware & Herramientas</h3>
+                    <div class="skill-tags">
+                        <span class="skill-tag">Arduino</span>
+                        <span class="skill-tag">ESP32</span>
+                        <span class="skill-tag">ESP8266</span>
+                        <span class="skill-tag">Solid Edge</span>
+                        <span class="skill-tag">PCB Design</span>
+                    </div>
+                </div>
+                <div class="skill-category">
+                    <h3>Habilidades Blandas</h3>
+                    <div class="skill-tags">
+                        <span class="skill-tag">Trabajo en equipo</span>
+                        <span class="skill-tag">Gestión del tiempo</span>
+                        <span class="skill-tag">Proactividad</span>
+                        <span class="skill-tag">Microsoft Office</span>
+                    </div>
+                </div>
+                <div class="skill-category">
+                    <h3>Idiomas</h3>
+                    <div class="skill-tags">
+                        <span class="skill-tag">Español (Nativo)</span>
+                        <span class="skill-tag">Inglés (B2)</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="contact" class="section fade-in">
+            <h2 class="section-title">Contacto</h2>
+            <div class="contact-grid">
+                <a href="tel:+5493489635338" class="contact-card">
+                    <div class="contact-icon">📞</div>
+                    <h3>Teléfono</h3>
+                    <p>(+54) 9 3489 635338</p>
+                </a>
+                <a href="mailto:luucas.trapani@gmail.com" class="contact-card">
+                    <div class="contact-icon">📧</div>
+                    <h3>Email</h3>
+                    <p>luucas.trapani@gmail.com</p>
+                </a>
+                <div class="contact-card">
+                    <div class="contact-icon">📍</div>
+                    <h3>Ubicación</h3>
+                    <p>Campana, Buenos Aires, Argentina</p>
+                </div>
+                <a href="https://www.linkedin.com/in/lucas-trapani-088091211/" target="_blank" rel="noopener noreferrer" class="contact-card">
+                    <div class="contact-icon">🔗</div>
+                    <h3>LinkedIn</h3>
+                    <p>Visitar perfil</p>
+                </a>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <p>&copy; 2025 Lucas Trapani &mdash; Portfolio creado con HTML, CSS y JavaScript.</p>
+    </footer>
+
+    <a href="LucasTrapani_CV.pdf" download class="floating-cv" aria-label="Descargar CV">
+        <span class="floating-cv-icon">📄</span>
+        <span class="floating-cv-text">CV</span>
+    </a>
+
+    <script type="module" src="script.js"></script>
+</body>
+</html>
